@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DJ HAP.S - 클럽 믹싱 & 운동 음악. Y2K에서 EDM까지, K-POP 리믹스와 클럽 믹셋으로 당신의 운동과 파티를 완성하세요.">
+    <title>DJ HAP.S | Club Mix & Workout Beats</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-effects">
+        <div class="bg-gradient"></div>
+        <div class="bg-grid"></div>
+        <div class="particle" style="--x: 10%; --y: 20%; --duration: 6s; --delay: 0s;"></div>
+        <div class="particle" style="--x: 80%; --y: 15%; --duration: 8s; --delay: 1s;"></div>
+        <div class="particle" style="--x: 30%; --y: 70%; --duration: 7s; --delay: 2s;"></div>
+        <div class="particle" style="--x: 70%; --y: 60%; --duration: 5s; --delay: 0.5s;"></div>
+        <div class="particle" style="--x: 50%; --y: 40%; --duration: 9s; --delay: 3s;"></div>
+        <div class="particle" style="--x: 90%; --y: 80%; --duration: 6s; --delay: 1.5s;"></div>
+        <div class="particle" style="--x: 15%; --y: 90%; --duration: 7s; --delay: 2.5s;"></div>
+        <div class="particle" style="--x: 60%; --y: 30%; --duration: 8s; --delay: 4s;"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="assets/logo.png" alt="DJ HAP.S Logo" class="logo-img">
+                <span class="logo-text">DJ HAP<span class="logo-dot">.</span>S</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">HOME</a></li>
+                <li><a href="#tracks" class="nav-link">TRACKS</a></li>
+                <li><a href="#about" class="nav-link">ABOUT</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://www.youtube.com/@DJHAP.S" target="_blank" class="btn-subscribe" id="btn-subscribe">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z"/></svg>
+                    SUBSCRIBE
+                </a>
+                <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                <span class="badge-text">🔥 NOW STREAMING</span>
+            </div>
+            <div class="hero-logo-wrap">
+                <img src="assets/logo.png" alt="DJ HAP.S Logo" class="hero-center-logo">
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">CLUB MIX</span>
+                <span class="title-line title-accent">&</span>
+                <span class="title-line">WORKOUT BEATS</span>
+            </h1>
+            <p class="hero-subtitle">
+                Y2K에서 EDM까지 — K-POP 리믹스와 클럽 믹셋으로<br>
+                당신의 <span class="text-glow">운동</span>과 <span class="text-glow">파티</span>를 완성하세요
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="150">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">TRACKS</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-suffix">K+</span>
+                    <span class="stat-label">PLAYS</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="24">0</span><span class="stat-suffix">/7</span>
+                    <span class="stat-label">BEATS</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#tracks" class="btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    지금 듣기
+                </a>
+                <a href="https://www.youtube.com/@DJHAP.S" target="_blank" class="btn-secondary">
+                    채널 방문 →
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="eq-bars">
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scrollIndicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+
+
+    <!-- Tracks Section -->
+    <section class="section tracks" id="tracks">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">🎵 TRACK LIST</span>
+                <h2 class="section-title">인기 트랙</h2>
+                <p class="section-desc">운동 & 파티에 딱 맞는 에너지 넘치는 믹스들</p>
+            </div>
+            <div class="track-grid">
+                <!-- Track 1 - Second Video -->
+                <div class="track-card" data-video-id="rP9kWkjFnHQ">
+                    <div class="track-thumbnail">
+                        <img src="https://i.ytimg.com/vi/rP9kWkjFnHQ/hqdefault.jpg" alt="윤하 Parade Tropical EDM Remix" loading="lazy">
+                        <div class="track-overlay">
+                            <button class="play-btn" aria-label="재생">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            </button>
+                        </div>
+                        <span class="track-duration">REMIX</span>
+                    </div>
+                    <div class="track-info">
+                        <h4 class="track-name">🌊 윤하(Younha) - Parade</h4>
+                        <p class="track-genre">Tropical EDM Remix 🏖️</p>
+                    </div>
+                </div>
+
+                <!-- Track 2 -->
+                <div class="track-card" data-video-id="yJIW1RsAMVI">
+                    <div class="track-thumbnail">
+                        <img src="https://i.ytimg.com/vi/yJIW1RsAMVI/hqdefault.jpg" alt="404 NOT FOUND 클럽 믹셋" loading="lazy">
+                        <div class="track-overlay">
+                            <button class="play-btn" aria-label="재생">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            </button>
+                        </div>
+                        <span class="track-duration">MIX</span>
+                    </div>
+                    <div class="track-info">
+                        <h4 class="track-name">🚨 404 NOT FOUND</h4>
+                        <p class="track-genre">Y2K to EDM Club Mixset 🔊</p>
+                    </div>
+                </div>
+
+                <!-- Track 3 - Placeholder from channel -->
+                <div class="track-card" data-url="https://www.youtube.com/@DJHAP.S">
+                    <div class="track-thumbnail placeholder-thumb">
+                        <div class="placeholder-content">
+                            <span class="placeholder-icon">🎧</span>
+                            <span class="placeholder-text">MORE MIXES</span>
+                        </div>
+                        <div class="track-overlay">
+                            <button class="play-btn" aria-label="더 보기">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="track-info">
+                        <h4 class="track-name">🔥 더 많은 믹스 보기</h4>
+                        <p class="track-genre">DJ HAP.S 채널 방문하기</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Genre Tags -->
+    <section class="section genres">
+        <div class="section-container">
+            <div class="genre-scroll">
+                <div class="genre-track">
+                    <span class="genre-tag">EDM</span>
+                    <span class="genre-tag">K-POP REMIX</span>
+                    <span class="genre-tag">CLUB MIX</span>
+                    <span class="genre-tag">WORKOUT</span>
+                    <span class="genre-tag">Y2K</span>
+                    <span class="genre-tag">TROPICAL HOUSE</span>
+                    <span class="genre-tag">BASS DROP</span>
+                    <span class="genre-tag">DANCE</span>
+                    <span class="genre-tag">FUTURE BASS</span>
+                    <span class="genre-tag">GYM BEATS</span>
+                    <span class="genre-tag">RUNNING MIX</span>
+                    <span class="genre-tag">PARTY</span>
+                    <!-- Duplicated for seamless scroll -->
+                    <span class="genre-tag">EDM</span>
+                    <span class="genre-tag">K-POP REMIX</span>
+                    <span class="genre-tag">CLUB MIX</span>
+                    <span class="genre-tag">WORKOUT</span>
+                    <span class="genre-tag">Y2K</span>
+                    <span class="genre-tag">TROPICAL HOUSE</span>
+                    <span class="genre-tag">BASS DROP</span>
+                    <span class="genre-tag">DANCE</span>
+                    <span class="genre-tag">FUTURE BASS</span>
+                    <span class="genre-tag">GYM BEATS</span>
+                    <span class="genre-tag">RUNNING MIX</span>
+                    <span class="genre-tag">PARTY</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">🎤 ABOUT</span>
+                    <h2 class="section-title">DJ HAP.S</h2>
+                    <p class="about-text">
+                        클럽 믹싱부터 운동 비트까지, DJ HAP.S가 선사하는 에너지 넘치는 사운드를 경험하세요. 
+                        Y2K 감성부터 최신 EDM 트렌드까지 다양한 장르를 넘나들며, 
+                        K-POP 리믹스와 클럽 믹셋으로 당신의 일상에 비트를 더합니다.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <span class="feature-icon">💪</span>
+                            <div>
+                                <h4>Workout Ready</h4>
+                                <p>헬스장에서 에너지를 극대화하는 고BPM 믹스</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎵</span>
+                            <div>
+                                <h4>Club Certified</h4>
+                                <p>클럽에서 검증된 프로 퀄리티 사운드</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🇰🇷</span>
+                            <div>
+                                <h4>K-POP Remix</h4>
+                                <p>인기 K-POP 트랙의 EDM 리믹스 전문</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://www.youtube.com/@DJHAP.S" target="_blank" class="btn-primary btn-yt">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z"/></svg>
+                        YouTube 채널 구독하기
+                    </a>
+                </div>
+                <div class="about-visual">
+                    <div class="vinyl-record">
+                        <div class="vinyl-outer">
+                            <div class="vinyl-grooves"></div>
+                            <div class="vinyl-label">
+                                <span class="vinyl-name">HAP.S</span>
+                                <span class="vinyl-sub">CLUB MIX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-icon">🎧</span>
+                    <span class="logo-text">DJ HAP<span class="logo-dot">.</span>S</span>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.youtube.com/@DJHAP.S" target="_blank" class="social-link" aria-label="YouTube">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DJ HAP.S. All Rights Reserved. Made with 🔥 & 🎵</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" autoplay loop>
+        <source src="assets/bg-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Floating Audio Control -->
+    <button class="music-toggle" id="musicToggle" aria-label="배경 음악 토글">
+        <span class="music-icon">🔇</span>
+        <div class="music-waves">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
